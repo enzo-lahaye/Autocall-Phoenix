@@ -1,0 +1,29 @@
+# Python et Jupyter
+__pycache__/
+.ipynb_checkpoints/
+
+# Sauvegardes de travail
+*.bak.*
+*.bak
+
+# Source et compilation LaTeX (seul le PDF est publié)
+Rapport/Rapport.tex
+Rapport/figures/
+Rapport/*.aux
+Rapport/*.fdb_latexmk
+Rapport/*.fls
+Rapport/*.log
+Rapport/*.out
+Rapport/*.toc
+Rapport/*.synctex.gz
+
+# Notes de travail personnelles (tuteur, trame, règles de rédaction)
+CLAUDE.md
+TRAME_PROJET.md
+Rapport/REGLES_REDACTION.md
+
+# Fichiers de Claude Code
+.claude/
+
+# Réseaux de test (RAPIDE = True dans Phase_4)
+reseaux_phase4/*_rapide.pt

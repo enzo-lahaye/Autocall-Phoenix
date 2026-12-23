@@ -1,0 +1,7 @@
+numpy>=2.0
+scipy>=1.13
+matplotlib>=3.9
+torch>=2.3          # partie 4 et partie 5 (deep hedging)
+cma>=4.0            # partie 2 (calibration CMA-ES)
+ipywidgets>=8.0     # partie 2 (curseurs interactifs, facultatif)
+jupyterlab
